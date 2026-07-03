@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tamil Kumaran</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=VLSI+Engineer;RTL+Design+Engineer;Verilog+HDL+Developer;Digital+Design+Enthusiast;ASIC+Design+Learner;Future+Verification+Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=VLSI+Engineer;RTL+Design+Engineer;Verilog+HDL+Developer;Digital+Design+Enthusiast;ASIC+Design;Verification+Engineer" />
 </p>
 
 <p align="center">
@@ -62,20 +62,6 @@
 
 # 🚀 Featured Projects
 
-### 🏧 ATM Machine Controller
-✔ PIN Verification
-
-✔ Balance Enquiry
-
-✔ Cash Withdrawal
-
-✔ Cash Deposit
-
-✔ RTL Design
-
-✔ Functional Verification
-
----
 
 ### 🔢 8-bit ALU
 
@@ -121,17 +107,7 @@
 
 ---
 
-# 📈 GitHub Stats
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tamilkumaran-DV&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamilkumaran-DV&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
 
 # 🔥 GitHub Streak
 
@@ -143,15 +119,7 @@
 
 ---
 
-# 🏆 GitHub Trophies
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=tamilkumaran-DV&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</p>
-
----
 
 # 📊 Activity Graph
 
