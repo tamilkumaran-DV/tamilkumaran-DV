@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tamil Kumaran</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=VLSI+Engineer;RTL+Design+Engineer;Verilog+HDL+Developer;Digital+Design+Enthusiast;ASIC+Design;Verification+Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=850&lines=VLSI+Engineer;Verification+Engineer;Verilog+HDL+Developer;Digital+Design+Enthusiast;RTL+Design+Engineer;ASIC+Design" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 # 💫 About Me
 
-🎓 Electrical and Electronics Engineering Graduate
+🎓 Electrical and Electronics Engineering Student
 
 💻 Passionate about **VLSI Design, RTL Design, Digital Electronics & Verification**
 
@@ -45,8 +45,6 @@
 <img src="https://img.shields.io/badge/UVM-blueviolet?style=for-the-badge"/>
 
 <img src="https://img.shields.io/badge/ModelSim-008080?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Xilinx%20Vivado-red?style=for-the-badge"/>
 
 <img src="https://img.shields.io/badge/Quartus-blue?style=for-the-badge"/>
 
